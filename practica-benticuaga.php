@@ -11,7 +11,7 @@
 *
 *@return string saludo
 */
-function hola($nombre){
+function saludo($nombre){
 	$saludo='Hola mundo soy '.$nombre;
 	return $saludo;
 }
